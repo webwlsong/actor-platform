@@ -11,7 +11,7 @@ object Resolvers {
     Resolver.bintrayRepo("dnvriend", "maven"),
     Resolver.bintrayRepo("dwhjames", "maven"),
     Resolver.bintrayRepo("krasserm", "maven"),
-    "eaio" at "http://eaio.com/maven2",
+    "central" at "https://repo1.maven.org/maven2",
     "gcm-server-repository" at "https://raw.githubusercontent.com/slorber/gcm-server-repository/master/releases/"
   )
 }
