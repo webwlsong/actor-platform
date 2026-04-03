@@ -21,12 +21,12 @@ object Dependencies {
     val akkaHttpSpray           = "com.typesafe.akka"             %% "akka-http-spray-json-experimental" % V.akkaExperimental
     val akkaSlf4j               = "com.typesafe.akka"             %% "akka-slf4j"                    % V.akka
 
-    val akkaPersistenceJdbc     = "com.github.dnvriend"           %% "akka-persistence-jdbc"         % "1.1.7"
+    val akkaPersistenceJdbc     = "com.github.dnvriend"           %% "akka-persistence-jdbc"         % "1.0.7"
     val apacheEmail             = "org.apache.commons"            %  "commons-email"                 % "1.4"
 
     val concmap                 = "com.googlecode.concurrentlinkedhashmap" % "concurrentlinkedhashmap-lru" % "1.4.2"
     val caffeine                = "com.github.ben-manes.caffeine" %  "caffeine"                      % "1.2.0"
-    val eaioUuid                = "com.eaio.uuid"                 %  "uuid"                          % "3.4"
+    val eaioUuid                = "com.eaio.uuid"                 %  "uuid"                          % "3.2"
 
     val configs                 = "com.github.kxbmap"             %% "configs"                       % "0.2.4"
 

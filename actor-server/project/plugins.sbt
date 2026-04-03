@@ -1,7 +1,7 @@
 resolvers ++= Seq(
-  "Typesafe repository" at "http://repo.typesafe.com/typesafe/releases/",
+  "Typesafe repository" at "https://repo.typesafe.com/typesafe/releases/",
   "Sonatype OSS Releases" at "https://oss.sonatype.org/content/repositories/releases/",
-  "Flyway" at "http://flywaydb.org/repo",
+  "Flyway" at "https://flywaydb.org/repo",
   Classpaths.sbtPluginReleases
 )
 
@@ -11,7 +11,7 @@ addSbtPlugin("net.virtual-void" % "sbt-dependency-graph" % "0.7.5")
 
 addSbtPlugin("io.spray" % "sbt-revolver" % "0.7.2")
 
-addSbtPlugin("org.flywaydb" % "flyway-sbt" % "3.1")
+//addSbtPlugin("org.flywaydb" % "flyway-sbt" % "3.1")
 
 addSbtPlugin("org.scoverage" % "sbt-scoverage" % "1.0.4")
 
